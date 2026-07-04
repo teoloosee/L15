@@ -24,6 +24,8 @@ app.set('view engine', 'ejs');
 // enable static files
 app.use(express.static('public'));
 
+app.use(express.urlencoded({ extended: true }));
+
 // Define routes
 // Example:
 app.get('/', (req, res) => {
